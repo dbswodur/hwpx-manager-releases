@@ -1,16 +1,18 @@
 <div align="center">
 
-# HWPX Manager - HWPX 이미지 연결 관리자
+# HWPX Manager
 
-**한글(`.hwpx`) 문서의 포함·연결 이미지를 한눈에 점검하고 안전하게 관리하는 데스크톱 도구**
+**한글(`.hwpx`) 보고서의 사진을 한눈에 점검하고 안전하게 정리하는 데스크톱 앱**  
+**Check, fix, and package every photo in your Hangul (`.hwpx`) reports with confidence**  
+**Revisa, corrige y prepara todas las fotos de tus informes Hangul (`.hwpx`) sin complicaciones**
 
-[![Latest Build](https://img.shields.io/github/v/release/dbswodur/hwpx-manager-releases?label=Latest%20Build&style=flat-square)](https://github.com/dbswodur/hwpx-manager-releases/releases/latest)
-[![macOS Apple Silicon](https://img.shields.io/badge/macOS-Apple%20Silicon%20(arm64)-000000?style=flat-square&logo=apple&logoColor=white)](https://github.com/dbswodur/hwpx-manager-releases/releases/latest/download/HWPXManager-mac-arm64.dmg)
-[![Windows x64](https://img.shields.io/badge/Windows-10%2F11%20(x64)-0078D6?style=flat-square&logo=windows&logoColor=white)](https://github.com/dbswodur/hwpx-manager-releases/releases/latest/download/HWPXManager-win-x64.exe)
+[![Version v1.0.81](https://img.shields.io/badge/Version-v1.0.81-2563EB?style=flat-square)](https://github.com/dbswodur/hwpx-manager-releases/releases/tag/v1.0.81)
+[![Released 2026-12-01](https://img.shields.io/badge/Released-2026--12--01-4B5563?style=flat-square)](https://github.com/dbswodur/hwpx-manager-releases/releases/tag/v1.0.81)
+[![macOS arm64 ~28.8 MB](https://img.shields.io/badge/macOS%20arm64-~28.8%20MB-000000?style=flat-square&logo=apple&logoColor=white)](https://github.com/dbswodur/hwpx-manager-releases/releases/latest/download/HWPX-Manager-1.0.81.dmg)
+[![Windows x64 ~22.7 MB](https://img.shields.io/badge/Windows%20x64-~22.7%20MB-0078D6?style=flat-square&logo=windows&logoColor=white)](https://github.com/dbswodur/hwpx-manager-releases/releases/latest/download/HWPXManager.exe)
+[![Free up to 3 images](https://img.shields.io/badge/Free-Up%20to%203%20images-16A34A?style=flat-square)](https://hwpx-landing.vercel.app)
 
-### [공식 사이트 바로가기 및 Pro 구매하기 → https://hwpx-landing.vercel.app](https://hwpx-landing.vercel.app)
-
-[![공식 사이트 · Pro 구매 (Polar)](https://img.shields.io/badge/Official%20Site%20%C2%B7%20Pro%20(Polar)-hwpx--landing.vercel.app-2563EB?style=for-the-badge)](https://hwpx-landing.vercel.app)
+[![Official Site · Pro (Polar)](https://img.shields.io/badge/Official%20Site%20%C2%B7%20Pro%20(Polar)-hwpx--landing.vercel.app-2563EB?style=for-the-badge)](https://hwpx-landing.vercel.app)
 
 [한국어](#한국어) · [English](#english) · [Español](#español)
 
@@ -20,98 +22,370 @@
 
 ## 한국어
 
-**HWPX Manager - HWPX 이미지 연결 관리자**는 한글(`.hwpx`) 문서 안의 이미지와 외부 이미지 연결 상태를 한눈에 확인하고 편집·정리할 수 있는 데스크톱 앱입니다(현재 빌드: **`build-80`**).
+### HWPX Manager란?
 
-문서 속 이미지의 상태를 **`포함됨`**, **`연결됨`**, **`없음`**, **`손상됨`**으로 명확하게 구분해 표시하며, **`전체`** / **`이미지`** / **`태그`** 보기와 함께 **`미리 보기`**, **`교체`**, **`이름 바꾸기`**, **`경로 변경`**, **`새 경로 지정`**, **`임시 저장`**, **`저장`**, **`취소`**, **`되돌리기`** 작업을 안정적으로 지원합니다.
+보고서를 제출하기 직전에 사진이 빠졌거나 깨져 당황한 적이 있으신가요? **HWPX Manager (`v1.0.81`)**는 한글(`.hwpx`) 문서 안에 들어 있거나 외부 폴더에 연결된 모든 사진을 한 화면에 모아 보여 주고, 안전하게 고치고 정리할 수 있는 데스크톱 도구입니다.
 
-> **공식 사이트 및 Pro 구매 (Polar 결제):** 제품 소개, 사용 안내, 라이선스 활성화 및 Pro 업그레이드는 공식 사이트 **[https://hwpx-landing.vercel.app](https://hwpx-landing.vercel.app)** 에서 이용하실 수 있습니다.
+복잡한 설정 없이 문서 파일을 끌어다 놓기만 하면 어떤 사진이 안전하게 들어 있고, 어떤 사진이 빠졌는지 바로 알 수 있습니다. **폴더에서 사진 파일을 옮기거나 바꾸면 목록이 알아서 자동으로 최신화**되므로, 직접 새로고침하지 않아도 항상 최신 상태를 보면서 작업할 수 있습니다.
 
-### 다운로드 (최신 빌드)
+> **공식 사이트 및 Pro 구매:** 제품 안내와 Pro 업그레이드(Polar 안전 결제)는 **[https://hwpx-landing.vercel.app](https://hwpx-landing.vercel.app)** 에서 이용하실 수 있습니다.
 
-| 플랫폼 | 파일명 | 다운로드 |
-| :--- | :--- | :--- |
-| **macOS** (Apple Silicon `arm64`, `.dmg`) | `HWPXManager-mac-arm64.dmg` | [![macOS 다운로드](https://img.shields.io/badge/macOS%20arm64-Download%20.dmg-000000?style=for-the-badge&logo=apple&logoColor=white)](https://github.com/dbswodur/hwpx-manager-releases/releases/latest/download/HWPXManager-mac-arm64.dmg) |
-| **Windows 10/11** (`x64`, 단일 실행 `.exe`) | `HWPXManager-win-x64.exe` | [![Windows 다운로드](https://img.shields.io/badge/Windows%20x64-Download%20.exe-0078D6?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/dbswodur/hwpx-manager-releases/releases/latest/download/HWPXManager-win-x64.exe) |
-| **체크섬** (`SHA-256`) | `SHA256SUMS.txt` | [![SHA256SUMS.txt 다운로드](https://img.shields.io/badge/SHA--256-SHA256SUMS.txt-4B5563?style=for-the-badge)](https://github.com/dbswodur/hwpx-manager-releases/releases/latest/download/SHA256SUMS.txt) |
+---
 
-모든 다운로드 링크는 별도의 버전 고정 없이 [최신 릴리스](https://github.com/dbswodur/hwpx-manager-releases/releases/latest)에 게시된 최신 빌드로 자동 연결됩니다.
+### 다운로드 (`v1.0.81`)
 
-### 주요 기능 (`build-80`)
+![버전 v1.0.81](https://img.shields.io/badge/Version-v1.0.81-2563EB?style=flat-square)
+![배포일 2026-12-01](https://img.shields.io/badge/Date-2026--12--01-4B5563?style=flat-square)
+![macOS 용량 ~28.8 MB](https://img.shields.io/badge/macOS-~28.8%20MB-000000?style=flat-square&logo=apple&logoColor=white)
+![Windows 용량 ~22.7 MB](https://img.shields.io/badge/Windows-~22.7%20MB-0078D6?style=flat-square&logo=windows&logoColor=white)
 
-- **상태 진단 및 안전한 편집 흐름**: 문서 내 이미지를 **`포함됨`**, **`연결됨`**, **`없음`**, **`손상됨`** 4가지 상태로 즉시 분류합니다. **`전체`** · **`이미지`** · **`태그`** 기준으로 항목을 살펴보며 **`교체`**, **`이름 바꾸기`**, **`경로 변경`**, **`새 경로 지정`**을 수행하고, **`임시 저장`**, **`저장`**, **`취소`**, **`되돌리기`**로 안전하게 작업을 반영하거나 복구할 수 있습니다.
-- **실시간 감지 (`/api/watch`)**: **5초 간격**으로 문서와 연결된 이미지 파일의 변경 여부를 자동 감지해 목록을 최신 상태로 유지합니다.
-- **JPG/PNG 변환기 (Pro)**: 문서 내 이미지를 용도에 맞게 JPG와 PNG 형식으로 깔끔하게 상호 변환합니다.
-- **공유용 / 연결용 다른 이름으로 저장**:
-  - **공유용 저장 (`_share.hwpx`)**: 이미지를 문서 내부에 모두 포함해 바로 전달할 수 있는 독립 파일로 저장하며, 문서 용량이 기준의 **80%를 초과할 경우 경고**를 표시합니다.
-  - **연결용 저장 (`_link.hwpx` + `_link_images/` 폴더)**: 이미지를 외부 `_link_images` 폴더로 분리해 연결함으로써 가벼운 문서 구조를 유지합니다.
-- **WMF `미리 보기`**: **Windows**에서는 네이티브 **GDI+** 렌더링으로 WMF 이미지를 바로 **`미리 보기`** 할 수 있으며, **macOS**에서는 전용 자리 표시자(placeholder)로 안내합니다.
-- **세부 필터 및 빠른 선택기**: 정밀 필터와 **상태 / 태그 / 확장자** 전환 선택기를 제공하며, **`지우기`** 버튼 한 번으로 설정된 필터를 즉시 초기화할 수 있습니다.
-- **항목 카운터 (`001/021`)**: 자릿수를 맞춘 `001/021` 형식 카운터로 대용량 문서의 이미지 진행 상황을 직관적으로 파악합니다.
-- **풀 나이트 모드**: 어두운 환경과 장시간 편집 작업에 적합한 완전한 다크 테마 인터페이스를 지원합니다.
-- **30일 오프라인 유예 라이선스**: 온라인 라이선스 확인 이후 최대 **30일간 오프라인 환경**에서도 끊김 없이 Pro 기능을 사용할 수 있습니다.
+| 플랫폼 | 파일명 | 크기 | 최신 링크 (`latest`) | 버전 고정 링크 (`v1.0.81`) |
+| :--- | :--- | :---: | :---: | :---: |
+| **macOS** (Apple Silicon `arm64`) | `HWPX-Manager-1.0.81.dmg` | **≈28.8 MB**<br><sub>30,205,104 bytes</sub> | [![macOS 다운로드](https://img.shields.io/badge/Download-.dmg-000000?style=for-the-badge&logo=apple&logoColor=white)](https://github.com/dbswodur/hwpx-manager-releases/releases/latest/download/HWPX-Manager-1.0.81.dmg) | [v1.0.81 직접 받기](https://github.com/dbswodur/hwpx-manager-releases/releases/download/v1.0.81/HWPX-Manager-1.0.81.dmg) |
+| **Windows 10/11** (`x64`) | `HWPXManager.exe` | **≈22.7 MB**<br><sub>23,796,843 bytes</sub> | [![Windows 다운로드](https://img.shields.io/badge/Download-.exe-0078D6?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/dbswodur/hwpx-manager-releases/releases/latest/download/HWPXManager.exe) | [v1.0.81 직접 받기](https://github.com/dbswodur/hwpx-manager-releases/releases/download/v1.0.81/HWPXManager.exe) |
+
+- **배포일:** `2026-12-01`
+- **체크섬 안내:** `v1.0.81`에는 별도의 `SHA256SUMS.txt` 파일이 포함되어 있지 않습니다(`build-80`에만 제공). 아래 **무결성 확인(SHA-256)** 섹션에 공식 해시값을 직접 기재해 두었으며, `SHA256SUMS.txt` 파일은 다음 릴리스부터 다시 함께 제공될 예정입니다.
+
+---
+
+### 보고서 빠른 시작 (4단계)
+
+1. **`.hwpx` 파일 끌어다 놓기** — 작업 중인 한글 보고서를 앱 창에 그대로 드래그하면 문서 안의 사진 목록이 즉시 열립니다.
+2. **빨간색으로 표시된 누락 사진 확인하기** — 빠졌거나 연결이 끊긴 사진이 빨간색으로 한눈에 드러납니다.
+3. **파일 이름을 유지한 채 재지정·교체하기** — 폴더가 옮겨진 사진은 새 위치를 지정하고, 수정된 사진은 원래 파일 이름을 그대로 유지하면서 깔끔하게 교체합니다.
+4. **용도에 맞게 `_share` 또는 `_link`로 저장하기** — 외부 전달·제출용은 모든 사진을 문서 안에 묶는 **`_share`**로, 가볍게 작업을 이어갈 때는 외부 폴더로 정리되는 **`_link`**로 저장합니다.
+
+---
+
+### 주요 기능
+
+- **한눈에 보이는 사진 상태와 안전한 편집**: 문서 안의 이미지를 **`포함됨`**, **`연결됨`**, **`없음`**, **`손상됨`** 4가지 상태로 바로 구분해 보여 줍니다. 미리 보기, 교체, 이름 바꾸기, 경로 변경, 새 경로 지정은 물론 임시 저장·저장·취소·되돌리기를 지원해 실수 없이 작업할 수 있습니다.
+- **자동 폴더 동기화**: 폴더에서 사진 파일을 옮기거나 이름을 바꾸거나 수정하면 **5초마다 목록이 알아서 자동으로 최신화**됩니다.
+- **제출용(`_share`)과 경량 작업용(`_link`) 분리 저장**:
+  - **`_share.hwpx` (전달·제출용)**: 모든 사진을 문서 안에 포함해 어느 PC에서 열어도 이미지가 깨지지 않으며, 용량이 기준의 80%를 넘으면 미리 알려 줍니다.
+  - **`_link.hwpx` + `_link_images/` (가벼운 작업용)**: 사진을 전용 폴더로 깔끔하게 빼내어 연결하므로 대용량 보고서도 빠르고 가볍게 편집할 수 있습니다.
+- **JPG/PNG 변환기 (Pro)**: 용량이 큰 PNG를 JPG로 줄이거나, 필요한 이미지를 JPG/PNG 간에 앱 안에서 바로 변환할 수 있습니다.
+- **즉시 미리 보기**: 목록에서 사진을 바로 확인할 수 있습니다(Windows에서는 WMF 그림도 바로 미리 보기를 지원하며, macOS에서는 안내 표시로 안전하게 보여 줍니다).
+- **빠른 필터와 `001/021` 진행 카운터**: 상태·태그·확장자별로 원하는 사진만 바로 골라 보고 버튼 한 번으로 필터를 초기화할 수 있으며, `001/021` 카운터로 큰 문서에서도 현재 위치를 쉽게 파악합니다.
+- **풀 나이트 모드**: 야간이나 장시간 보고서 작업에도 눈이 편안한 다크 화면을 제공합니다.
+- **30일 오프라인 사용 (Pro)**: 라이선스 활성화 후 인터넷이 없는 환경에서도 최대 30일간 Pro 기능을 그대로 사용할 수 있습니다.
+
+---
 
 ### Free vs Pro
 
 | 항목 | Free | Pro |
 | :--- | :---: | :---: |
-| `.hwpx` 파일당 관리 가능 이미지 | 최대 **2장** | **무제한** |
-| 기본 이미지·연결 관리 (`포함됨`/`연결됨`/`없음`/`손상됨`, `교체`, `경로 변경`, `새 경로 지정` 등) | 지원 | 지원 |
-| JPG/PNG 변환기 | — | 지원 |
-| 30일 오프라인 유예 라이선스 | — | 지원 |
-| 가격 | 무료 | **45,000 KRW** *(Polar 결제)* |
-| 라이선스 조건 | — | **영구 라이선스 · 14일 환불 보장** |
+| `.hwpx` 파일당 관리 가능 이미지 | **최대 3장**<br><sub>실제 보고서 작업 흐름 체험</sub> | **무제한** |
+| 상태 진단(`포함됨`/`연결됨`/`없음`/`손상됨`), 교체·재지정, `_share`/`_link` 저장, 자동 목록 갱신, 필터, 나이트 모드 | 포함 | 포함 |
+| JPG/PNG 변환기 | — | **포함** |
+| 인터넷 없이 최대 30일 사용 (오프라인 유예) | — | **포함** |
+| 가격 | 무료 | **일시불 약 €35 / 약 $40**<br><sub>Polar 안전 결제 · 결제 기준 45,000 KRW</sub> |
+| 라이선스 및 환불 | — | **영구 라이선스 · 14일 환불 보장** |
 
-> **Pro 구매 안내:** 공식 사이트 **[https://hwpx-landing.vercel.app](https://hwpx-landing.vercel.app)** 에서 **Polar**를 통해 안전하게 구매하실 수 있습니다.
+> **Pro 업그레이드:** **[https://hwpx-landing.vercel.app](https://hwpx-landing.vercel.app)** 에서 **Polar**를 통해 한 번의 결제로 영구 라이선스를 안전하게 구매하실 수 있습니다.
 
-### SHA-256 무결성 검증
+---
 
-실행 파일과 같은 폴더에 `SHA256SUMS.txt`를 다운로드한 뒤 아래 명령어로 무결성을 검증하세요.
+### 변경 이력 (Changelog)
 
-**macOS / Linux:**
+| 버전 | 배포일 | 주요 변경 사항 | 크기 |
+| :--- | :---: | :--- | :---: |
+| **`v1.0.81`** | `2026-12-01` | Free 버전 이미지 한도를 **최대 3장**으로 확대해 실제 보고서 흐름 체험 개선, `HWPX-Manager-1.0.81.dmg` 및 `HWPXManager.exe` 배포, README 인라인 SHA-256 해시 제공(`SHA256SUMS.txt`는 다음 릴리스에서 복원 예정) | macOS `≈28.8 MB`<br>Windows `≈22.7 MB` |
+| **`build-80`** | `2026-12-01` | 첫 공개 릴리스: 5초 자동 폴더 감지, `_share`/`_link` 저장, JPG/PNG 변환기(Pro), Windows WMF 미리 보기, 세부 필터, `001/021` 카운터, 풀 나이트 모드, 30일 오프라인 라이선스, `SHA256SUMS.txt` 포함 | [릴리스 보기](https://github.com/dbswodur/hwpx-manager-releases/releases/tag/build-80) |
+
+---
+
+### 무결성 확인(SHA-256) 및 첫 실행 보안 안내
+
+처음 앱을 실행할 때 macOS나 Windows에서 **"확인되지 않은 개발자"** 또는 **"Windows의 PC 보호"** 안내 창이 뜰 수 있습니다. 놀라지 않으셔도 됩니다. HWPX Manager는 현재 유료 Apple 공증이나 Windows EV 인증서 대신 **ad-hoc 서명**으로 배포되는 독립 개발 앱이기 때문에 운영체제가 처음 한 번만 사용자 확인을 요청하는 것입니다.
+
+`v1.0.81`에는 별도의 `SHA256SUMS.txt` 파일이 첨부되어 있지 않으며(해당 파일은 `build-80`에만 존재하며 다음 릴리스에서 다시 제공됩니다), 아래 공식 SHA-256 지문으로 다운로드한 파일이 원본과 100% 동일한지 언제든 직접 확인하실 수 있습니다.
+
+| 파일명 | 공식 SHA-256 해시 (`v1.0.81`) |
+| :--- | :--- |
+| `HWPX-Manager-1.0.81.dmg` | `5865ba80f8003e54b0a65e009a5bb35e0f66ca0d4402ae596b7858bf3d9f7f4a` |
+| `HWPXManager.exe` | `c0ec0c327e8da8e99630b6e4920334d5723e55a6765a04b4d81ea11a772e2df1` |
+
+#### macOS에서 처음 여는 방법 (1-2-3)
+
+1. `HWPX-Manager-1.0.81.dmg`를 열고 **`HWPX Manager.app`**을 **응용 프로그램(Applications)** 폴더로 끌어다 놓습니다.
+2. 처음 한 번만 `HWPX Manager.app`을 **우클릭 → 열기 → 열기 확인**으로 실행합니다 *(차단 메시지가 보이면 **시스템 설정 → 개인정보 보호 및 보안**에서 `그래도 열기`를 눌러 주세요)*.
+3. 이후부터는 다른 일반 앱처럼 더블 클릭으로 바로 열립니다.
+
+#### Windows에서 처음 여는 방법 (1-2-3)
+
+1. `HWPXManager.exe`를 더블 클릭합니다.
+2. *"Windows의 PC 보호"* 창이 나타나면 왼쪽의 **추가 정보**를 클릭합니다.
+3. 아래에 나타나는 **실행** 버튼을 누르면 바로 시작되며, 다음부터는 묻지 않고 실행됩니다.
+
+<details>
+<summary>선택 사항: 터미널·명령 프롬프트로 SHA-256 직접 확인하기 (클릭해서 펼치기)</summary>
+
+파일을 다운로드한 폴더에서 아래 명령어를 실행한 뒤, 출력된 64자리 문자열이 위 표의 공식 SHA-256 해시와 정확히 일치하는지 비교하세요.
+
+**macOS (터미널):**
 ```bash
-# 기본 macOS (shasum)
-shasum -a 256 -c SHA256SUMS.txt
-
-# GNU coreutils 환경 (sha256sum)
-sha256sum -c SHA256SUMS.txt
+shasum -a 256 HWPX-Manager-1.0.81.dmg
 ```
 
-**Windows (명령 프롬프트 / PowerShell):**
+**Windows (명령 프롬프트 / CMD):**
+```cmd
+certutil -hashfile HWPXManager.exe SHA256
+```
+
+**Windows (PowerShell):**
 ```powershell
-# 명령 프롬프트 (CMD)
-certutil -hashfile HWPXManager-win-x64.exe SHA256
-
-# PowerShell
-Get-FileHash HWPXManager-win-x64.exe -Algorithm SHA256
+Get-FileHash HWPXManager.exe -Algorithm SHA256
 ```
 
-출력된 해시값이 `SHA256SUMS.txt`의 해당 파일 해시와 정확히 일치하는지 확인하세요.
-
-### 최초 실행 시 보안 안내 (ad-hoc 서명 · Gatekeeper / SmartScreen)
-
-현재 배포 빌드는 유료 Apple Developer ID 공증 및 Windows EV 코드 서명 없이 **ad-hoc 서명**으로 패키징되어 있어 최초 실행 시 운영체제 보안 경고가 표시될 수 있습니다.
-
-- **macOS (Gatekeeper):** `.dmg`를 열어 `HWPX Manager.app`을 **응용 프로그램(Applications)** 폴더로 드래그한 뒤 실행하세요. ad-hoc 서명 앱이므로 더블 클릭 시 실행이 차단될 수 있습니다. 앱을 **우클릭 → 열기 → 열기 확인**으로 실행하거나, *시스템 설정 → 개인정보 보호 및 보안*에서 실행을 허용하세요.
-- **Windows (SmartScreen):** *"Windows의 PC 보호"* 경고가 나타나면 **추가 정보 → 실행**을 선택하세요.
-
-실행 전 반드시 `SHA256SUMS.txt`로 파일 무결성을 검증하시기 바랍니다.
+</details>
 
 ---
 
 ## English
 
-- **Overview (`build-80`):** Desktop image and link manager for Hangul (`.hwpx`) documents with live `/api/watch` detection every 5 seconds.
-- **Latest Downloads:** [macOS Apple Silicon `arm64` (.dmg)](https://github.com/dbswodur/hwpx-manager-releases/releases/latest/download/HWPXManager-mac-arm64.dmg) · [Windows 10/11 `x64` (.exe)](https://github.com/dbswodur/hwpx-manager-releases/releases/latest/download/HWPXManager-win-x64.exe) · [SHA256SUMS.txt](https://github.com/dbswodur/hwpx-manager-releases/releases/latest/download/SHA256SUMS.txt)
-- **Key Features:** Save as Shared (`_share.hwpx`, 80% size warning) or Linked (`_link.hwpx` + `_link_images/`), JPG/PNG converter (Pro), Windows GDI+ WMF preview (placeholder on macOS), fine filters (State/Tags/Extension with clear), `001/021` counter, and full Night Mode.
-- **Free vs Pro:** Free supports up to **2 images per file**; Pro unlocks **unlimited images**, JPG/PNG conversion, and a **30-day offline grace** lifetime license (**45,000 KRW** via Polar, **14-day refund**).
-- **Security & Full Details:** Ad-hoc signed builds—verify `SHA256SUMS.txt`, then use right-click → **Open** on macOS (Gatekeeper) or **More info → Run anyway** on Windows (SmartScreen). Visit **[https://hwpx-landing.vercel.app](https://hwpx-landing.vercel.app)** for full details and Pro checkout.
+### What Is HWPX Manager?
+
+Ever been minutes away from submitting a Hangul (`.hwpx`) report only to discover a missing or broken photo? **HWPX Manager (`v1.0.81`)** is a desktop app that shows every embedded and linked photo in your `.hwpx` document in one clear view so you can inspect, fix, and package your report safely.
+
+Just drop your document into the window to immediately see which images are safely inside the file and which ones are missing or broken. **If you move, rename, or replace a photo in your folder, the list updates on its own**—no manual refreshing needed.
+
+> **Official Site & Pro Checkout:** Learn more or upgrade to Pro (secure checkout via Polar) at **[https://hwpx-landing.vercel.app](https://hwpx-landing.vercel.app)**.
+
+---
+
+### Downloads (`v1.0.81`)
+
+![Version v1.0.81](https://img.shields.io/badge/Version-v1.0.81-2563EB?style=flat-square)
+![Date 2026-12-01](https://img.shields.io/badge/Date-2026--12--01-4B5563?style=flat-square)
+![macOS size ~28.8 MB](https://img.shields.io/badge/macOS-~28.8%20MB-000000?style=flat-square&logo=apple&logoColor=white)
+![Windows size ~22.7 MB](https://img.shields.io/badge/Windows-~22.7%20MB-0078D6?style=flat-square&logo=windows&logoColor=white)
+
+| Platform | File Name | Size | Latest Link (`latest`) | Versioned Link (`v1.0.81`) |
+| :--- | :--- | :---: | :---: | :---: |
+| **macOS** (Apple Silicon `arm64`) | `HWPX-Manager-1.0.81.dmg` | **≈28.8 MB**<br><sub>30,205,104 bytes</sub> | [![Download macOS .dmg](https://img.shields.io/badge/Download-.dmg-000000?style=for-the-badge&logo=apple&logoColor=white)](https://github.com/dbswodur/hwpx-manager-releases/releases/latest/download/HWPX-Manager-1.0.81.dmg) | [Direct v1.0.81](https://github.com/dbswodur/hwpx-manager-releases/releases/download/v1.0.81/HWPX-Manager-1.0.81.dmg) |
+| **Windows 10/11** (`x64`) | `HWPXManager.exe` | **≈22.7 MB**<br><sub>23,796,843 bytes</sub> | [![Download Windows .exe](https://img.shields.io/badge/Download-.exe-0078D6?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/dbswodur/hwpx-manager-releases/releases/latest/download/HWPXManager.exe) | [Direct v1.0.81](https://github.com/dbswodur/hwpx-manager-releases/releases/download/v1.0.81/HWPXManager.exe) |
+
+- **Published:** `2026-12-01`
+- **Checksums note:** `v1.0.81` does not include a separate `SHA256SUMS.txt` asset (that file only existed in `build-80`). Both official SHA-256 hashes are listed inline in the **SHA-256 Verification** section below, and `SHA256SUMS.txt` will return in the next release.
+
+---
+
+### 4-Step Report Quickstart
+
+1. **Drag your `.hwpx` file in** — drop your report onto the app window and every image in the document appears right away.
+2. **Spot what's missing in red** — missing or broken images are immediately highlighted in red so nothing slips past you.
+3. **Relocate or replace while keeping the filename** — point moved photos to their new folder or swap in an updated image while preserving the original filename.
+4. **Save as `_share` to deliver or `_link` to keep working light** — save as **`_share`** to bundle every photo inside one submission-ready file, or **`_link`** to keep images in a companion folder so your working file stays fast and light.
+
+---
+
+### Key Features
+
+- **Clear image status & safe editing**: Instantly classifies every photo as **Embedded**, **Linked**, **Missing**, or **Broken**. Preview, replace, rename, change paths, or relink with confidence—backed by temporary save, save, cancel, and undo/revert.
+- **Automatic live folder sync**: If you move, rename, or update a photo in your folder, **the list updates on its own every 5 seconds** so what you see always matches what's on disk.
+- **Two purpose-built save modes (`_share` and `_link`)**:
+  - **`_share.hwpx` (ready to deliver)**: Packs every photo inside a single file so nothing breaks when someone else opens it, with a clear heads-up if file size passes 80% of the recommended limit.
+  - **`_link.hwpx` + `_link_images/` (lightweight editing)**: Keeps photos organized outside the document in a clean folder so heavy reports stay nimble while you edit.
+- **JPG/PNG Converter (Pro)**: Convert images cleanly between JPG and PNG right inside the app to shrink oversized files or standardize formats.
+- **Instant image previews**: Check photos right from the list (including native WMF preview on Windows, and a clear placeholder notice on macOS).
+- **Quick filters & `001/021` counter**: Filter by status, tag, or file extension with a one-click reset, and always know where you are in large reports thanks to the `001/021` item counter.
+- **Full Night Mode**: A complete dark theme designed to stay easy on your eyes during long editing sessions.
+- **30 days offline (Pro)**: After activating your license online, keep using all Pro features for up to 30 days with no internet connection.
+
+---
+
+### Free vs Pro
+
+| Feature | Free | Pro |
+| :--- | :---: | :---: |
+| Images per `.hwpx` file | **Up to 3 images**<br><sub>Test the full real workflow</sub> | **Unlimited** |
+| Status check (Embedded/Linked/Missing/Broken), relink & replace, `_share` & `_link` save, live auto-refresh, filters, Night Mode | Included | Included |
+| JPG/PNG Converter | — | **Included** |
+| Up to 30 days offline (no internet needed) | — | **Included** |
+| Price | Free | **One-time ~€35 / ~$40 approx.**<br><sub>Secure checkout via Polar · billed at 45,000 KRW</sub> |
+| License & guarantee | — | **Permanent license · 14-day refund** |
+
+> **Upgrade to Pro:** Get your permanent license securely via **Polar** at **[https://hwpx-landing.vercel.app](https://hwpx-landing.vercel.app)**.
+
+---
+
+### Changelog
+
+| Version | Date | What's New | Size |
+| :--- | :---: | :--- | :---: |
+| **`v1.0.81`** | `2026-12-01` | Increased Free limit to **3 images** to test the real report workflow end-to-end; published updated `HWPX-Manager-1.0.81.dmg` & `HWPXManager.exe` builds; added inline SHA-256 hashes (`SHA256SUMS.txt` returning in the next release) | macOS `≈28.8 MB`<br>Windows `≈22.7 MB` |
+| **`build-80`** | `2026-12-01` | Initial public release: automatic 5-second folder refresh, `_share` / `_link` save modes, Pro JPG/PNG converter, Windows WMF preview, fine filters, `001/021` counter, full Night Mode, 30-day offline Pro license, and `SHA256SUMS.txt` | [View release](https://github.com/dbswodur/hwpx-manager-releases/releases/tag/build-80) |
+
+---
+
+### SHA-256 Verification & First-Launch Security Guide
+
+The very first time you open HWPX Manager, macOS or Windows may show a quick warning (*"unidentified developer"* or *"Windows protected your PC"*). Don't worry—this is completely expected. Because HWPX Manager is an independent desktop app packaged with an **ad-hoc signature** (rather than a paid Apple notarization or Windows EV certificate), your operating system simply asks you to confirm once before opening it.
+
+Because `v1.0.81` does not include a standalone `SHA256SUMS.txt` file (it was only bundled in `build-80` and will return in the next release), you can verify your download anytime against the official SHA-256 fingerprints right here:
+
+| File Name | Official SHA-256 Hash (`v1.0.81`) |
+| :--- | :--- |
+| `HWPX-Manager-1.0.81.dmg` | `5865ba80f8003e54b0a65e009a5bb35e0f66ca0d4402ae596b7858bf3d9f7f4a` |
+| `HWPXManager.exe` | `c0ec0c327e8da8e99630b6e4920334d5723e55a6765a04b4d81ea11a772e2df1` |
+
+#### Opening on macOS for the first time (1-2-3)
+
+1. Open `HWPX-Manager-1.0.81.dmg` and drag **`HWPX Manager.app`** into your **Applications** folder.
+2. On the first launch only, **right-click** (or Control-click) `HWPX Manager.app` → click **Open** → confirm **Open** *(if blocked, go to **System Settings → Privacy & Security** and click **Open Anyway**)*.
+3. After that, double-click the app normally like any other program.
+
+#### Opening on Windows for the first time (1-2-3)
+
+1. Double-click `HWPXManager.exe` to start the app.
+2. When *"Windows protected your PC"* appears, click **More info**.
+3. Click **Run anyway**—Windows will remember your choice from then on.
+
+<details>
+<summary>Optional: Check the SHA-256 hash yourself via terminal (click to expand)</summary>
+
+Run the command for your system in the folder where you downloaded the file and compare the 64-character output with the official SHA-256 table above.
+
+**macOS (Terminal):**
+```bash
+shasum -a 256 HWPX-Manager-1.0.81.dmg
+```
+
+**Windows (Command Prompt / CMD):**
+```cmd
+certutil -hashfile HWPXManager.exe SHA256
+```
+
+**Windows (PowerShell):**
+```powershell
+Get-FileHash HWPXManager.exe -Algorithm SHA256
+```
+
+</details>
 
 ---
 
 ## Español
 
-- **Qué es (`build-80`):** Gestor de escritorio de imágenes y enlaces para documentos `.hwpx` de Hangul con detección en vivo mediante `/api/watch` cada 5 segundos.
-- **Descargas (última compilación):** [macOS Apple Silicon `arm64` (.dmg)](https://github.com/dbswodur/hwpx-manager-releases/releases/latest/download/HWPXManager-mac-arm64.dmg) · [Windows 10/11 `x64` (.exe)](https://github.com/dbswodur/hwpx-manager-releases/releases/latest/download/HWPXManager-win-x64.exe) · [SHA256SUMS.txt](https://github.com/dbswodur/hwpx-manager-releases/releases/latest/download/SHA256SUMS.txt)
-- **Funciones clave:** Guardar como Compartido (`_share.hwpx`, aviso al superar el 80 %) o Enlazado (`_link.hwpx` + `_link_images/`), conversor JPG/PNG (Pro), vista previa WMF vía GDI+ en Windows (marcador en macOS), filtros finos (Estado/Etiquetas/Extensión con botón limpiar), contador `001/021` y modo noche completo.
-- **Free vs Pro:** **Free** admite hasta **2 imágenes por archivo**; **Pro** incluye imágenes **ilimitadas**, conversor JPG/PNG y **licencia de por vida** con periodo de gracia offline de **30 días** (**45,000 KRW** vía Polar, **reembolso de 14 días**).
-- **Seguridad y detalles completos:** Las compilaciones usan firma ad-hoc; verifica `SHA256SUMS.txt` y usa clic derecho → **Abrir** en macOS (Gatekeeper) o **Más información → Ejecutar de todas formas** en Windows (SmartScreen). Más detalles y compra de Pro en **[https://hwpx-landing.vercel.app](https://hwpx-landing.vercel.app)**.
+### ¿Qué es HWPX Manager?
+
+¿Alguna vez has ido a entregar un informe de Hangul (`.hwpx`) y a última hora faltaba una foto o salía rota? **HWPX Manager (`v1.0.81`)** es una aplicación de escritorio que reúne en una sola vista todas las fotos incrustadas y enlazadas de tu documento `.hwpx` para que puedas revisarlas, corregirlas y dejar tu informe listo sin sustos.
+
+Solo tienes que arrastrar tu documento a la ventana para ver al instante qué imágenes están seguras dentro del archivo y cuáles faltan o están dañadas. **Si mueves, renombras o cambias una foto en tu carpeta, la lista se actualiza sola**, sin tener que recargar nada a mano.
+
+> **Web oficial y compra de Pro:** Más información y actualización a Pro (cobro seguro vía Polar) en **[https://hwpx-landing.vercel.app](https://hwpx-landing.vercel.app)**.
+
+---
+
+### Descargas (`v1.0.81`)
+
+![Versión v1.0.81](https://img.shields.io/badge/Version-v1.0.81-2563EB?style=flat-square)
+![Fecha 2026-12-01](https://img.shields.io/badge/Date-2026--12--01-4B5563?style=flat-square)
+![Tamaño macOS ~28.8 MB](https://img.shields.io/badge/macOS-~28.8%20MB-000000?style=flat-square&logo=apple&logoColor=white)
+![Tamaño Windows ~22.7 MB](https://img.shields.io/badge/Windows-~22.7%20MB-0078D6?style=flat-square&logo=windows&logoColor=white)
+
+| Plataforma | Nombre del archivo | Tamaño | Enlace siempre actualizado (`latest`) | Enlace versionado (`v1.0.81`) |
+| :--- | :--- | :---: | :---: | :---: |
+| **macOS** (Apple Silicon `arm64`) | `HWPX-Manager-1.0.81.dmg` | **≈28.8 MB**<br><sub>30.205.104 bytes</sub> | [![Descargar macOS .dmg](https://img.shields.io/badge/Download-.dmg-000000?style=for-the-badge&logo=apple&logoColor=white)](https://github.com/dbswodur/hwpx-manager-releases/releases/latest/download/HWPX-Manager-1.0.81.dmg) | [Directo v1.0.81](https://github.com/dbswodur/hwpx-manager-releases/releases/download/v1.0.81/HWPX-Manager-1.0.81.dmg) |
+| **Windows 10/11** (`x64`) | `HWPXManager.exe` | **≈22.7 MB**<br><sub>23.796.843 bytes</sub> | [![Descargar Windows .exe](https://img.shields.io/badge/Download-.exe-0078D6?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/dbswodur/hwpx-manager-releases/releases/latest/download/HWPXManager.exe) | [Directo v1.0.81](https://github.com/dbswodur/hwpx-manager-releases/releases/download/v1.0.81/HWPXManager.exe) |
+
+- **Fecha de publicación:** `2026-12-01`
+- **Nota sobre verificaciones:** `v1.0.81` no incluye un archivo `SHA256SUMS.txt` aparte (solo existía en `build-80`). Tienes ambos hashes SHA-256 oficiales justo abajo en la sección **Verificación SHA-256**, y el archivo `SHA256SUMS.txt` volverá en el próximo release.
+
+---
+
+### Inicio rápido para informes en 4 pasos
+
+1. **Arrastra tu `.hwpx`** — suelta tu informe dentro de la ventana y aparecerá al instante el listado completo de fotos.
+2. **Mira qué falta en rojo** — las imágenes perdidas o dañadas destacan de inmediato en rojo para localizarlas en segundos.
+3. **Reubica o sustituye manteniendo el nombre** — señala la nueva carpeta donde guardaste la foto o cámbiala por otra actualizada conservando el nombre original.
+4. **Guarda como `_share` para entregar o `_link` para seguir ligero** — usa **`_share`** para entregar un único archivo con todas las fotos incrustadas, o **`_link`** para seguir trabajando con un documento ágil y ligero.
+
+---
+
+### Funciones clave
+
+- **Estado claro de cada foto y edición sin miedo**: Clasifica cada imagen como **Incrustada**, **Enlazada**, **Falta** o **Dañada**. Permite vista previa, sustituir, renombrar, cambiar ruta o reubicar con guardado temporal, guardar, cancelar y deshacer para no perder nunca tu trabajo.
+- **Actualización automática al vuelo**: Si mueves, renombras o editas una foto en tu carpeta, **la lista se actualiza sola cada 5 segundos**, manteniéndolo todo siempre al día.
+- **Dos formas inteligentes de guardar (`_share` y `_link`)**:
+  - **`_share.hwpx` (para entregar o enviar)**: Mete todas las fotos dentro del documento para que nunca se rompan al abrirlo en otro equipo, con un aviso útil si el peso supera el 80 % del límite recomendado.
+  - **`_link.hwpx` + `_link_images/` (para seguir trabajando ligero)**: Separa las fotos en una carpeta ordenada junto al documento para que los informes grandes se abran y editen rápido.
+- **Conversor JPG/PNG (Pro)**: Convierte imágenes entre JPG y PNG sin salir de la app para reducir archivos pesados o unificar formatos.
+- **Vista previa al instante**: Revisa cada foto directamente en la lista (incluye vista previa nativa de archivos WMF en Windows y un indicador claro en macOS).
+- **Filtros rápidos y contador `001/021`**: Filtra por estado, etiqueta o extensión y limpia los filtros con un solo clic, sabiendo siempre en qué punto vas gracias al contador `001/021`.
+- **Modo noche completo**: Interfaz oscura pensada para cuidar la vista en sesiones largas de revisión.
+- **30 días sin internet (Pro)**: Tras activar tu licencia con conexión, puedes seguir usando todas las funciones Pro hasta 30 días sin internet.
+
+---
+
+### Free vs Pro
+
+| Función | Free | Pro |
+| :--- | :---: | :---: |
+| Imágenes por archivo `.hwpx` | **Hasta 3 imágenes**<br><sub>Para probar el flujo real completo</sub> | **Ilimitadas** |
+| Diagnóstico (Incrustada/Enlazada/Falta/Dañada), reubicar/sustituir, guardar `_share` y `_link`, actualización automática, filtros y modo noche | Incluido | Incluido |
+| Conversor JPG/PNG | — | **Incluido** |
+| Hasta 30 días sin internet | — | **Incluido** |
+| Precio | Gratis | **Pago único ~35 € / ~$40 aprox.**<br><sub>Cobro seguro vía Polar · cargo base 45.000 KRW</sub> |
+| Licencia y garantía | — | **Licencia permanente · 14 días de reembolso** |
+
+> **Comprar Pro:** Consigue tu licencia permanente con pago seguro vía **Polar** en **[https://hwpx-landing.vercel.app](https://hwpx-landing.vercel.app)**.
+
+---
+
+### Historial de versiones (Changelog)
+
+| Versión | Fecha | Novedades | Tamaño |
+| :--- | :---: | :--- | :---: |
+| **`v1.0.81`** | `2026-12-01` | Límite Free ampliado a **3 imágenes** para probar el flujo real de informes; nuevos instaladores `HWPX-Manager-1.0.81.dmg` y `HWPXManager.exe`; hashes SHA-256 inline en el README (`SHA256SUMS.txt` llegará en el próximo release) | macOS `≈28.8 MB`<br>Windows `≈22.7 MB` |
+| **`build-80`** | `2026-12-01` | Primera publicación: actualización automática cada 5 s, guardado `_share`/`_link`, conversor JPG/PNG (Pro), vista previa WMF en Windows, filtros finos, contador `001/021`, modo noche completo, licencia Pro con 30 días offline y `SHA256SUMS.txt` | [Ver release](https://github.com/dbswodur/hwpx-manager-releases/releases/tag/build-80) |
+
+---
+
+### Verificación SHA-256 y aviso de primera apertura (firma ad-hoc)
+
+La primera vez que abras HWPX Manager es completamente normal que macOS o Windows muestren un aviso (*"desarrollador no identificado"* o *"Windows protegió su PC"*). No significa que el archivo sea peligroso: simplemente es una app independiente distribuida con **firma ad-hoc** (sin certificado de pago de Apple ni certificado EV de Windows), así que tu sistema te pide confirmación solo la primera vez.
+
+Como `v1.0.81` no trae un archivo `SHA256SUMS.txt` independiente (solo existía en `build-80` y volverá en el próximo release), aquí tienes las huellas SHA-256 oficiales para comprobar que tu descarga es 100 % auténtica:
+
+| Archivo | Hash SHA-256 oficial (`v1.0.81`) |
+| :--- | :--- |
+| `HWPX-Manager-1.0.81.dmg` | `5865ba80f8003e54b0a65e009a5bb35e0f66ca0d4402ae596b7858bf3d9f7f4a` |
+| `HWPXManager.exe` | `c0ec0c327e8da8e99630b6e4920334d5723e55a6765a04b4d81ea11a772e2df1` |
+
+#### Cómo abrirlo la primera vez en macOS (1-2-3)
+
+1. Abre `HWPX-Manager-1.0.81.dmg` y arrastra **`HWPX Manager.app`** a tu carpeta **Aplicaciones**.
+2. Solo la primera vez, haz **clic derecho** (o Control + clic) sobre `HWPX Manager.app` → **Abrir** → confirma en **Abrir** *(si aparece bloqueada, entra en **Ajustes del Sistema → Privacidad y seguridad** y pulsa **Abrir igualmente**)*.
+3. A partir de ahí podrás abrirla con doble clic como cualquier otra app.
+
+#### Cómo abrirlo la primera vez en Windows (1-2-3)
+
+1. Haz doble clic sobre `HWPXManager.exe`.
+2. Si aparece *"Windows protegió su PC"*, haz clic en **Más información**.
+3. Pulsa **Ejecutar de todas formas**: Windows recordará tu elección a partir de ese momento.
+
+<details>
+<summary>Opcional: Comprobar el hash SHA-256 desde la terminal (haz clic para desplegar)</summary>
+
+Ejecuta el comando de tu sistema en la carpeta donde descargaste el archivo y verifica que el código de 64 caracteres coincide exactamente con la tabla oficial de arriba.
+
+**macOS (Terminal):**
+```bash
+shasum -a 256 HWPX-Manager-1.0.81.dmg
+```
+
+**Windows (Símbolo del sistema / CMD):**
+```cmd
+certutil -hashfile HWPXManager.exe SHA256
+```
+
+**Windows (PowerShell):**
+```powershell
+Get-FileHash HWPXManager.exe -Algorithm SHA256
+```
+
+</details>
